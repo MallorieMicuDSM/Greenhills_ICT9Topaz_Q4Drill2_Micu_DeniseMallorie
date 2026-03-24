@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    body {
+        font-family: Tahoma;
+       justify-content: center;
+
+    }
+</style>
+</head>
+<body>
+<h1>Heat Index Checker</h1>
+    <form>
+    <label>Degree in °C </label>
+    <input type="number" placeholder="In degrees" id="degree">
+
+    <label>Humidity </label>
+    <input type="number" placeholder="In %" id="humid">
+
+    <input type="button" onclick="heat_index()" value="Check">
+
+</form>
+
+<div id="display1"></div>
+<script src="main.js"></script>
+</body>
+</html>
